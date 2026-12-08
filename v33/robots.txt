@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /admin.html
+Sitemap: https://laithrescueassociation.github.io/v33/sitemap.xml
